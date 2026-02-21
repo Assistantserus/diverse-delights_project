@@ -1,0 +1,49 @@
+{
+  "name": "diverse-delights",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@fortawesome/free-brands-svg-icons": "^6.6.0",
+    "@fortawesome/free-solid-svg-icons": "^6.6.0",
+    "@fortawesome/react-fontawesome": "^0.2.2",
+    "axios": "^1.7.7",
+    "bcrypt": "^5.1.1",
+    "bcryptjs": "^2.4.3",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.4.5",
+    "fast-levenshtein": "^3.0.0",
+    "framer-motion": "^11.11.17",
+    "fuse.js": "^7.0.0",
+    "mongoose": "^8.7.2",
+    "next": "^14.2.17",
+    "next-auth": "^4.24.9",
+    "node-fetch": "^3.3.2",
+    "node-nlp": "^4.27.0",
+    "nodemailer": "^6.9.16",
+    "razorpay": "^2.9.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-hook-form": "^7.53.2",
+    "react-hot-toast": "^2.4.1",
+    "react-icons": "^5.3.0",
+    "react-loading-skeleton": "^3.5.0",
+    "react-select": "^5.8.3",
+    "react-select-country-list": "^2.2.3",
+    "react-toastify": "^10.0.6",
+    "scrollreveal": "^4.0.9",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.16",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14"
+  }
+}
