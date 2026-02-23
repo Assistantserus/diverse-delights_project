@@ -1,8 +1,6 @@
 # Diverse Delights
 
-An e-commerce web application built using Next.js that allows users to browse products, manage accounts, and place orders seamlessly.
-
----
+A full-stack e-commerce web application built with Next.js, featuring user authentication, admin dashboard, product management, and order processing.
 
 ## Features
 
